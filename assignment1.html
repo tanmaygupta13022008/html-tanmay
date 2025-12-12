@@ -1,0 +1,124 @@
+<!--Assignment 1-->
+<!--Part A-Forms -->
+
+<!--1.Create a form to collect student details -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <label>Name:</label><input type="text"><br>
+        <label>Email:</label><input type="email"><br>
+        <label>Password:</label><input type="password"><br>
+        <label>Gender:</label><input type="radio"><label>Male</label><input type="radio"><label>Female</label><br>
+        <label>Skills:</label>
+        <input type="checkbox"><label>HTML</label>
+        <input type="checkbox"><label>CSS</label>
+        <input type="checkbox"><label>Javascript</label><br>
+
+        <input type="submit">
+    </form>
+</body>
+</html>
+
+<br><br><br>
+
+
+<!--2. Create a login form with username and password. Add a reset button that clears all
+fields.-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+    <fieldset>
+            <legend>Login:</legend>
+        Username: <input type="textbox"><br>
+        Password: <input type="password"><br>
+        <input type="reset">
+    </fieldset>
+    </form>
+</body>
+</html>
+
+<br><br><br>
+
+
+<!--3.Design a form to collect course registration details-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <fieldset>
+            <legend>course registration</legend>        
+        <select>
+            <option>CSE</option>
+            <option>ME</option>
+            <option>ECE</option>
+            <option>EE</option>
+            <option>Chemical</option>
+        </select><br><br>
+        Date of Birth:<input type="date"><br><br>
+        Upload Image:<input type="file"><br><br>
+        <input type="submit">
+        </fieldset>
+    </form>
+</body>
+</html>
+
+<br><br>
+
+
+<!--4. Make a form with two textboxes (First Name, Last Name). When user clicks on
+Submit, the form should send data to register.html using the POST method.-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="register.html" method="post">
+        First Name:<input type="text"><br>
+        Last Name:<input type="text"><br>
+        <input type="submit">
+    </form>
+</body>
+</html>
+
+<br>
+
+<!--5. Create a feedback form with a textarea for comments and a rating system (1 to 5
+using radio buttons).-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <textarea></textarea><br>
+        <input type="radio"><label>1</label>
+        <input type="radio"><label>2</label>
+        <input type="radio"><label>3</label>
+        <input type="radio"><label>4</label>
+        <input type="radio"><label>5</label>
+    </form>
+</body>
+</html>

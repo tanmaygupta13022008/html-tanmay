@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            height:150px; width: 150px;
+            border:2px solid black;
+            animation-name: animation1,animation2;
+            animation-duration:4s;
+            animation-iteration-count:infinite;
+            border-radius: 10px;  
+            position:relative; 
+        }   
+
+        @keyframes animation1{
+            0%{background: radial-gradient(red, brown, darkred); }
+            50%{background: radial-gradient(green, darkgreen, rgb(0, 48, 0));}
+            100%{background: radial-gradient(orange, orangered, rgb(155, 41, 0));}
+        }
+        @keyframes animation2{
+            from{top:0px; left:0px;}
+            to{top:0px; left:400px;}
+        }
+    </style>
+</head>
+<body>
+    <div></div>
+</body>
+</html>

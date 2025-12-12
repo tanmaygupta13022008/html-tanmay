@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CSS Priority Example</title>
+
+  <!-- Link to external CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Internal CSS -->
+  <style>
+    p{color: blue;}
+    .special{color: orange;}
+    #unique{color: purple;}
+  </style>
+</head>
+<body>
+  <h2>CSS Priority Demo</h2>
+  <p>external css</p>
+  <p> internal css</p>
+  <p style="color: red;">inline css</p>
+  <p class="special">class selector</p>
+  <p id="unique">id selector</p>
+  <p id="unique" class="special" style="color: yellowgreen;">priority order check-inline highest</p>
+  <p id="unique" class="special" >priority order check-id greater than class</p>
+</body>
+</html>

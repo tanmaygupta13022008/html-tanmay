@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Rotating Flower</title>
+<style>
+    body {display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;}
+
+    .flower {width: 200px; height: 200px;
+        position: relative;
+        animation: spin 6s linear infinite;}
+
+    .petal {width: 80px; height: 80px;
+        background:#ff7bc3;
+        border-radius:50%;
+        position:absolute;}
+
+    .p1 { top: 0; left: 60px; }
+    .p2 { top: 60px; right: 0; }
+    .p3 { bottom: 0; left: 60px; }
+    .p4 { top: 60px; left: 0; }
+
+    .center {width: 80px; height: 80px;
+        background: #ffe066;
+        border-radius: 50%;
+        position: absolute;
+        top: 60px; left: 60px;}
+
+    @keyframes spin {
+        from { transform: rotate(0deg); }
+        to   { transform: rotate(360deg); }
+    }
+</style>
+</head>
+<body>
+    <div class="flower">
+        <div class="petal p1"></div>
+        <div class="petal p2"></div>
+        <div class="petal p3"></div>
+        <div class="petal p4"></div>
+        <div class="center"></div>
+    </div>
+</body>
+</html>

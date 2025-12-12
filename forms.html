@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="save.html" method="post">
+        <fieldset>        <!-- fieldset for making border-->
+        <legend>Personal Information:</legend>
+        <label>First Name:</label>
+        <input type="text" name="firstname" value="" id="" required><br>   <!--required is used-->
+
+        Last Name:<input type="text" name="lastname" value="abc" readonly><br>       <!--value for giving initial value and readonly for making it only readable not changeable-->
+
+        <label>Password:</label><input type="password"><br><br>
+
+        <label>Textarea</label>
+        <textarea minlength="3" maxlength="9"></textarea><br><br>
+
+        <input type="checkbox"><label>C++</label><br>
+        <input type="checkbox"><label>HTML</label><br>
+        <input type="checkbox"><label>JAVA</label><br><br>
+
+        <input type="radio"><label>C++</label><br>
+        <input type="radio"><label>HTML</label><br>
+        <input type="radio"><label>JAVA</label><br><br>
+
+        <select>
+            <option>C++</option>
+            <option>HTML</option>
+            <option selected>JAVA</option>
+        </select><br><br>
+
+        <label>Select a file to upload</label><input type="file">
+        <br><br>
+        <input type="button" value="OK"> <br><br>
+        <input type="submit">   <br><br>
+        <input type="reset"> <br><br>
+        <input type="image" name="Imagebutton" src="HTML5_logo.png" width="100px" height="100px">  <br><br>
+
+        <label>DOB</label><input type="date"><br>
+        <input type="range">
+
+        </fieldset>
+    </form>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>The Fieldset Element</h1>
+    <form>
+        <fieldset>
+            <legend>Personalia:</legend>
+            <label>First name:</label><input type="text" required><br>
+            Last name:<input type="text"required><br>
+            Email:<input type="email" required><br>
+            Birthday:<input type="date" required><br>
+            <input type="submit">
+
+        </fieldset>
+    </form>
+</body>
+</html>
